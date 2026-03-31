@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reuben J. John</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* GLOBAL /
+section {
+  padding: 120px 10%;
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/ HERO /
+.hero {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: none;
+  transform: scale(1.2);
+  filter: brightness(0.35);
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 15%;
+  left: 10%;
+}
+
+.hero h1 {
+  font-size: 80px;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  color: #aaa;
+  font-size: 18px;
+}
+
+/ GRID /
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.reel {
+  height: 500px;
+  overflow: hidden;
+  border-radius: 18px;
+  transition: transform 0.6s ease;
+}
+
+.reel:hover {
+  transform: scale(1.05);
+}
+
+.reel iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/ TEXT /
+.center {
+  text-align: center;
+}
+
+.about {
+  max-width: 700px;
+  margin: auto;
+  color: #bbb;
+  line-height: 1.8;
+}
+
+/ SKILLS /
+.skills span {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 22px;
+  border: 1px solid #333;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.skills span:hover {
+  border-color: #fff;
+  color: #fff;
+}
+
+/ CTA /
+.cta a {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 34px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cta a:hover {
+  background: #fff;
+  color: #000;
+}
+
+/ PARALLAX BLOCK /
+.parallax {
+  height: 70vh;
+  background: url('hero.jpg') center/cover fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parallax h2 {
+  font-size: 50px;
+  font-family: 'Playfair Display', serif;
+}
+
+/ FOOTER */
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <iframe src="https://www.instagram.com/reel/DVI6PCeCKom/embed"></iframe>
+  <div class="hero-content">
+    <h1>Reuben J. John</h1>
+    <p>Filmmaker • Actor • Visual Storyteller</p>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <div class="center">
+    <h2>About</h2>
+    <p class="about">
+      I create cinematic visuals that blend emotion, storytelling, and modern culture.
+      My work focuses on immersive experiences that feel raw, real, and visually striking.
+    </p>
+  </div>
+</section>
+
+<!-- PARALLAX -->
+<div class="parallax">
+  <h2>Visual Storytelling</h2>
+</div>
+
+<!-- WORK -->
+<section>
+  <h2 class="center">Selected Work</h2>
+  <div class="grid">
+
+    <div class="reel">
+      <iframe src="https://www.instagram.com/p/DBYs_5nPwyj/embed"></iframe>
+    </div>
+
+    <div class="reel">
+      <iframe src="https://www.instagram.com/p/CpdLBgUPgt6/embed"></iframe>
+    </div>
+
+    <div class="reel">
+      <iframe src="https://www.instagram.com/p/C_vSwJhotfl/embed"></iframe>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="center skills">
+  <h2>Expertise</h2>
+  <span>Filmmaking</span>
+  <span>Acting</span>
+  <span>Creative Direction</span>
+  <span>Editing</span>
+  <span>Content Strategy</span>
+</section>
+
+<!-- CTA -->
+<section class="center cta">
+  <h2>Work With Me</h2>
+  <p>Available for films, collaborations & brand projects</p>
+  <a href="https://instagram.com/_.reuben._____">Contact Me</a>
+</section>
+
+<footer>
+  © 2026 Reuben J. John
+</footer>
+
+<!-- SCROLL ANIMATION SCRIPT -->
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+  const trigger = window.innerHeight * 0.85;
+
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+
+    if(top < trigger) {
+      sec.classList.add("show");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
